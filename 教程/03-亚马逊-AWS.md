@@ -13,6 +13,8 @@
 
 ## 第一步：Free plan 的限制与升级
 
+注册入口：**https://aws.amazon.com/free/**
+
 - 注册资料提示：姓名、地址填真实信息；地址的街道、楼栋、房号用**拼音/英文**书写（美国厂商的地址校验器普遍不认中文字符，举例：`No. 123 Renmin Road, Yuzhong District`），邮编填真实邮编，持卡人信息与注册资料保持一致
 - 免费套餐（Free plan）下，Lightsail 只能在**注册时分配的初始区域**（如悉尼 ap-southeast-2）建机，其他区域一律 403
 - 要解锁：先升 **Paid plan**，再激活 **Advanced features（高级功能）**（在 AWS Settings / 项目页操作，过程中有邮箱验证码，本人完成）
